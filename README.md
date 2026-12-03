@@ -1,5 +1,7 @@
 # 青禾校园 · 网站版
 
+> **在线访问：<https://zzyyff10086.github.io/qinghe-campus/>**
+
 「青禾校园」课程实训项目的静态网站，包含应用介绍页和 Android APK 下载。纯 HTML/CSS，无框架、无外部依赖。
 
 ## 目录结构

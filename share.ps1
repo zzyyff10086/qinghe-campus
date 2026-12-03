@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 $site = $PSScriptRoot
 $port = 8787
 $base = "http://127.0.0.1:$port/"

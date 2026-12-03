@@ -35,6 +35,12 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\serve.ps1 -Port 8787
 双击 `公网分享.cmd`，脚本会启动本地服务并调用 `cloudflared` 生成一个
 `https://xxxx.trycloudflare.com` 地址。把该地址发给别人即可访问。
 
+如果换一台电脑使用，先安装 cloudflared：
+
+```powershell
+winget install --id Cloudflare.cloudflared -e
+```
+
 注意：该地址是**临时**的，关闭窗口或电脑休眠后失效，重新运行会得到新地址。
 适合课堂演示、临时发给同学试用。
 

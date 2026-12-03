@@ -79,6 +79,11 @@ winget install --id Cloudflare.cloudflared -e
 - 主题色变量位于 `<style>` 顶部的 `:root`：`--green`、`--green-deep` 等。
 - 替换 APK 时，保持文件名 `QingheCampus-v1.0.0.apk` 不变，或同步修改下载按钮的 `href`。
 
+## 更新线上网站
+
+修改文件后，双击 `更新网站.cmd`，输入一句更新说明并回车，脚本会自动提交并推送。
+GitHub Pages 通常 1 分钟内自动重新发布，刷新线上地址即可看到变化。
+
 ## 说明
 
 - APK 为本地自签名安装包，仅用于课程实训演示；安装时需在手机上允许“安装未知应用”。

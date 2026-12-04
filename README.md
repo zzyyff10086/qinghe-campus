@@ -16,6 +16,9 @@ QingheCampus-Site/
 ├─ serve.ps1                  零依赖本地 Web 服务器（PowerShell）
 ├─ 启动网站.cmd               双击启动并自动打开浏览器
 ├─ 公网分享.cmd               一键生成临时公网地址（cloudflared）
+├─ 更新网站.cmd               提交并推送更新到 GitHub Pages
+├─ publish-surge.ps1          发布到 Surge.sh 备用站
+├─ 发布备用站.cmd             双击发布 Surge.sh 备用站
 └─ README.md
 ```
 
@@ -80,6 +83,8 @@ winget install --id Cloudflare.cloudflared -e
 - 文案、颜色、卡片内容都在 `index.html` 内，直接编辑即可。
 - 主题色变量位于 `<style>` 顶部的 `:root`：`--green`、`--green-deep` 等。
 - 替换 APK 时，保持文件名 `QingheCampus-v1.0.0.apk` 不变，或同步修改下载按钮的 `href`。
+- 下载按钮当前指向 QQ 文件分享链接 <https://qfile.qq.com/q/zXfHxBRB4I>；仓库内的 APK 作为备用，网站仍在原地址托管。
+- 如需改用仓库内直链下载，把按钮的 `href` 改回 `QingheCampus-v1.0.0.apk` 即可。
 
 ## 更新线上网站
 

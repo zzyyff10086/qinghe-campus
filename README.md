@@ -1,6 +1,8 @@
 # 青禾校园 · 网站版
 
 > **在线访问：<https://zzyyff10086.github.io/qinghe-campus/>**
+>
+> **备用访问：<https://qinghe-campus.surge.sh/>**
 
 「青禾校园」课程实训项目的静态网站，包含应用介绍页和 Android APK 下载。纯 HTML/CSS，无框架、无外部依赖。
 
@@ -83,6 +85,9 @@ winget install --id Cloudflare.cloudflared -e
 
 修改文件后，双击 `更新网站.cmd`，输入一句更新说明并回车，脚本会自动提交并推送。
 GitHub Pages 通常 1 分钟内自动重新发布，刷新线上地址即可看到变化。
+
+如果 GitHub 访问不稳定，可双击 `发布备用站.cmd`，把同样的内容发布到
+Surge.sh 备用地址：<https://qinghe-campus.surge.sh/>
 
 ## 说明
 
